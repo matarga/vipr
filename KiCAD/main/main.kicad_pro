@@ -542,34 +542,27 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.2,
-        "diff_pair_gap": 0.25,
-        "diff_pair_width": 0.2,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "+3.3V",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "diff_pair_gap": 0.5,
+        "diff_pair_width": 0.4,
+        "microvia_diameter": 0.6,
+        "microvia_drill": 0.2,
+        "name": "PWR_BUS",
+        "pcb_color": "rgb(132, 0, 0)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
+        "track_width": 0.4,
         "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3
+        "via_diameter": 1.2,
+        "via_drill": 0.6
       },
       {
-        "clearance": 0.25,
-        "diff_pair_gap": 0.25,
-        "diff_pair_width": 0.2,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "5V",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "diff_pair_gap": 0.2,
+        "name": "USB_90R_DIFF",
+        "pcb_color": "rgb(194, 0, 194)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.5,
-        "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3
+        "track_width": 0.9862,
+        "tuning_profile": "USB_90R_DIFF"
       }
     ],
     "meta": {
@@ -586,16 +579,20 @@
     },
     "netclass_patterns": [
       {
-        "netclass": "+3.3V",
+        "netclass": "Default",
         "pattern": "+3.3V"
       },
       {
-        "netclass": "5V",
+        "netclass": "Default",
         "pattern": "5V"
       },
       {
-        "netclass": "5V",
+        "netclass": "Default",
         "pattern": "V+"
+      },
+      {
+        "netclass": "USB_90R_DIFF",
+        "pattern": "USB*"
       }
     ]
   },
@@ -790,7 +787,7 @@
         "uuid": "404d1fe7-019d-42b7-b54c-646cb66b7dc1"
       }
     ],
-    "used_designators": "TP1-15,U1-7,U9,SW1-6,C1-29,#PWR1-39,D1-5,#SYM1,J1-6,H1-4,BT1,R1-21,Q1-2,TDI1,TMS1,#FLG1,TDO1,L1-6,FL1-2,TCK1",
+    "used_designators": "TP1-15,Y1,#PWR1-39,D1-5,C1-29,SW1-6,U1-7,U9,#SYM1,J1-6,H1-4,BT1,R1-21,Q1-2,TDI1,TMS1,#FLG1,L1-6,TDO1,FL1-2,TH1,TCK1",
     "variants": []
   },
   "sheets": [
@@ -804,6 +801,25 @@
     "meta": {
       "version": 0
     },
-    "tuning_profiles_impedance_geometric": []
+    "tuning_profiles_impedance_geometric": [
+      {
+        "enable_time_domain_tuning": true,
+        "layer_entries": [
+          {
+            "bottom_reference_layer": "B.Cu",
+            "delay": 5876800,
+            "diff_pair_gap": 0,
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "UNDEFINED",
+            "width": 986200
+          }
+        ],
+        "profile_name": "USB_90R_DIFF",
+        "target_impedance": 90.0,
+        "type": 0,
+        "via_overrides": [],
+        "via_prop_delay": 0
+      }
+    ]
   }
 }
