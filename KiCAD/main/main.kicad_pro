@@ -569,14 +569,7 @@
       "version": 5
     },
     "net_colors": null,
-    "netclass_assignments": {
-      "CHRG_BAT": [
-        "5V"
-      ],
-      "V+": [
-        "5V"
-      ]
-    },
+    "netclass_assignments": null,
     "netclass_patterns": [
       {
         "netclass": "Default",
@@ -787,7 +780,7 @@
         "uuid": "404d1fe7-019d-42b7-b54c-646cb66b7dc1"
       }
     ],
-    "used_designators": "TP1-15,Y1,#PWR1-39,D1-5,C1-29,SW1-6,U1-7,U9,#SYM1,J1-6,H1-4,BT1,R1-21,Q1-2,TDI1,TMS1,#FLG1,L1-6,TDO1,FL1-2,TH1,TCK1",
+    "used_designators": "TCK1,TH1,FL1-2,TDO1,L1-6,#FLG1,TMS1,TDI1,Q1-2,R1-21,BT1-2,H1-4,J1-6,#SYM1,U1-10,SW1-6,C1-32,FB1,D1-8,#PWR1-48,Y1,TP1-15",
     "variants": []
   },
   "sheets": [
