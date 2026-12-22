@@ -722,6 +722,18 @@
           "label": "Sim.Library",
           "name": "Sim.Library",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KLC_S5.1",
+          "name": "KLC_S5.1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KLC_S3.3",
+          "name": "KLC_S3.3",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -780,7 +792,7 @@
         "uuid": "404d1fe7-019d-42b7-b54c-646cb66b7dc1"
       }
     ],
-    "used_designators": "TCK1,TH1,FL1-2,TDO1,L1-6,#FLG1,TMS1,TDI1,Q1-2,R1-21,BT1-2,H1-4,J1-6,#SYM1,U1-10,SW1-6,C1-32,FB1,D1-8,#PWR1-48,Y1,TP1-15",
+    "used_designators": "JP1-2,R1-21,H1-4,BT1-2,TMS1,#FLG1,TCK1,TH1,FL1-2,TDO1,L1-6,J1-6,#SYM1,U1-10,C1-32,FB1,SW1-6,TDI1,Q1-2,D1-8,#PWR1-48,Y1,TP1-15",
     "variants": []
   },
   "sheets": [
