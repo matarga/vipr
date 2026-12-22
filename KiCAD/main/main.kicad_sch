@@ -6324,6 +6324,155 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 236.22 188.595)
+		(end 261.62 193.04)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "068bb316-5cd1-415f-9e0c-8b19294a591a")
+	)
+	(bezier
+		(pts
+			(xy 13.97 207.645) (xy 13.97 240.03) (xy 17.145 207.645) (xy 17.145 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1068d8d2-3a58-453f-83a0-69d7dffa041f")
+	)
+	(rectangle
+		(start 33.02 213.995)
+		(end 60.96 218.44)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3f5bf8c9-f029-4533-8aad-2414ac230fb1")
+	)
+	(rectangle
+		(start 32.385 102.87)
+		(end 64.77 105.41)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4730cb98-20b7-4ac4-b35a-e04e0df36aea")
+	)
+	(bezier
+		(pts
+			(xy 261.62 188.595) (xy 279.4 188.595) (xy 290.83 188.595) (xy 290.83 200.025)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "62485fa2-0718-4b20-98ac-69e7b4c396bb")
+	)
+	(rectangle
+		(start 250.19 200.025)
+		(end 290.83 203.2)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a3f5ab20-0248-4363-9415-26615827af7c")
+	)
+	(rectangle
+		(start 24.13 113.03)
+		(end 72.39 120.015)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "aca9c3e2-513f-4e11-b6a9-15499ec22288")
+	)
+	(rectangle
+		(start 17.145 240.03)
+		(end 67.945 244.475)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b7fa881c-1545-4477-b5b0-d953441e73ac")
+	)
+	(bezier
+		(pts
+			(xy 13.97 198.755) (xy 13.97 161.925) (xy 67.31 156.845) (xy 67.31 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c95644ef-8a1f-4cd0-a2d8-c04da956b70d")
+	)
+	(bezier
+		(pts
+			(xy 210.82 196.85) (xy 210.82 188.595) (xy 219.71 188.595) (xy 236.22 188.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d413124e-f846-4816-8526-8f47a7e5d5e1")
+	)
+	(rectangle
+		(start 13.97 198.755)
+		(end 53.975 207.645)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e085147b-1c08-4803-b557-f22475101acc")
+	)
+	(bezier
+		(pts
+			(xy 88.9 211.455) (xy 76.835 205.105) (xy 76.835 205.105) (xy 60.96 213.995)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f60d0329-fd67-4c47-975e-f1500fe54521")
+	)
 	(text "Use ONLY a 2000 mAh battery!!!!"
 		(exclude_from_sim no)
 		(at 48.641 104.521 0)
@@ -6334,25 +6483,35 @@
 		)
 		(uuid "0a0de2c6-22f7-45b0-ba6c-ea7b513003b9")
 	)
-	(text "Make a 5V source pls!!!!!"
+	(text "This is why the clock is powered off of PB0 as\ndefenied in the HAL where PB0 is configured as so"
 		(exclude_from_sim no)
-		(at 183.515 145.415 0)
+		(at 42.545 242.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "582a7c86-2fff-4cff-9083-6d94f06d3720")
+		(uuid "2264c28b-3080-4ef8-85d0-abb8b379b7dd")
 	)
-	(text "For R_{iset} use a 1% tolerance resistor to avoid issues with the R_{iset} \nshort test upon startup when using the maximum charge current setting"
+	(text "For R_{iset} use a 1% tolerance resistor to avoid \nissues with the R_{iset} short test upon startup \nwhen using the maximum charge current setting"
 		(exclude_from_sim no)
-		(at 62.23 116.205 0)
+		(at 48.26 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "5c04b51e-1aad-4d2f-bd5e-c77d8d8e8390")
+	)
+	(text "Connect the new ~{DTR} pin to PH3-BOOT0"
+		(exclude_from_sim no)
+		(at 270.51 201.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6a62e4fb-51e0-46b6-96c8-299b3df7e851")
 	)
 	(text "32mHz*"
 		(exclude_from_sim no)
@@ -6364,9 +6523,29 @@
 		)
 		(uuid "8b5f779f-6be7-460e-836e-26fc87d7b1a7")
 	)
+	(text "This pin is reserved for \nBOOT0, please leave it open"
+		(exclude_from_sim no)
+		(at 46.99 216.535 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9a094b4d-50d7-4682-9ce6-f15be8b8ade5")
+	)
+	(text "The 4.7K pulldown makes\nthis pin now ~{DTR}"
+		(exclude_from_sim no)
+		(at 248.92 191.135 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "de83a222-a3c8-4150-90c9-ce9afbaee7f5")
+	)
 	(text "When the HSE is called to operate \nthe STM32 will power on PB0 to supply\nthe TXCO, when in sleep PB0 power \nwill be cut to reduce current draw"
 		(exclude_from_sim no)
-		(at 36.83 203.2 0)
+		(at 14.605 203.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6876,10 +7055,6 @@
 		(uuid "44528b4e-983b-495f-a649-2c0797bb139e")
 	)
 	(no_connect
-		(at 208.28 200.025)
-		(uuid "550a761f-d8be-4aa7-8d86-a469b7d7c33e")
-	)
-	(no_connect
 		(at 106.045 266.7)
 		(uuid "7eb7ef42-ad42-46fb-8154-eb5d4cab84fa")
 	)
@@ -7219,16 +7394,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 164.465) (xy 73.66 164.465)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1444a65c-56ae-417e-8450-86c0923d8b8e")
-	)
-	(wire
-		(pts
 			(xy 180.34 71.755) (xy 180.34 74.93)
 		)
 		(stroke
@@ -7319,7 +7484,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.265 208.915) (xy 198.12 208.915)
+			(xy 210.82 208.915) (xy 198.12 208.915)
 		)
 		(stroke
 			(width 0)
@@ -7619,7 +7784,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 197.485) (xy 215.265 197.485)
+			(xy 208.28 197.485) (xy 210.82 197.485)
 		)
 		(stroke
 			(width 0)
@@ -8269,7 +8434,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.265 207.01) (xy 215.265 208.915)
+			(xy 210.82 208.28) (xy 210.82 208.915)
 		)
 		(stroke
 			(width 0)
@@ -10179,7 +10344,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.265 197.485) (xy 215.265 199.39)
+			(xy 210.82 197.485) (xy 210.82 200.66)
 		)
 		(stroke
 			(width 0)
@@ -10439,7 +10604,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 164.465) (xy 73.66 173.355)
+			(xy 73.66 172.72) (xy 73.66 173.355)
 		)
 		(stroke
 			(width 0)
@@ -10877,17 +11042,17 @@
 	)
 	(global_label "VR_PA"
 		(shape tri_state)
-		(at 71.12 164.465 180)
+		(at 73.66 172.72 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "85915bf7-8755-4d37-859b-e07fe54061dc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.3387 164.465 0)
+			(at 73.66 162.9387 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10895,7 +11060,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -13726,7 +13891,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 215.265 203.2 0)
+		(at 210.82 204.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13737,7 +13902,7 @@
 		(fields_autoplaced yes)
 		(uuid "36563937-f10d-419d-b42a-7144a030b91e")
 		(property "Reference" "R2"
-			(at 217.805 201.9299 0)
+			(at 213.36 203.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13748,7 +13913,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 217.805 204.4699 0)
+			(at 213.36 205.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13759,7 +13924,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 213.487 203.2 90)
+			(at 209.042 204.47 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13770,7 +13935,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.265 203.2 0)
+			(at 210.82 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13781,7 +13946,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 215.265 203.2 0)
+			(at 210.82 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
