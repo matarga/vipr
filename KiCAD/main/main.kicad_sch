@@ -8503,6 +8503,18 @@
 		(uuid "4730cb98-20b7-4ac4-b35a-e04e0df36aea")
 	)
 	(rectangle
+		(start 139.065 99.06)
+		(end 235.585 141.605)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4fa7304d-195a-44ea-a281-444283b69742")
+	)
+	(rectangle
 		(start 203.835 235.585)
 		(end 219.075 242.57)
 		(stroke
@@ -8669,6 +8681,16 @@
 			)
 		)
 		(uuid "2264c28b-3080-4ef8-85d0-abb8b379b7dd")
+	)
+	(text "Gonna have to be changed bcs i cant find stock"
+		(exclude_from_sim no)
+		(at 207.645 144.145 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4eebbc0d-3a0f-4af5-8782-21fd1e490d03")
 	)
 	(text "For R_{iset} use a 1% tolerance resistor to avoid \nissues with the R_{iset} short test upon startup \nwhen using the maximum charge current setting"
 		(exclude_from_sim no)
@@ -11507,7 +11529,7 @@
 	)
 	(wire
 		(pts
-			(xy 75.565 59.69) (xy 75.565 65.405)
+			(xy 76.2 59.69) (xy 76.2 65.405)
 		)
 		(stroke
 			(width 0)
@@ -12657,7 +12679,7 @@
 	)
 	(wire
 		(pts
-			(xy 75.565 59.69) (xy 74.93 59.69)
+			(xy 76.2 59.69) (xy 74.93 59.69)
 		)
 		(stroke
 			(width 0)
@@ -15538,7 +15560,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C107365"
 			(at 86.36 99.695 0)
 			(hide yes)
 			(show_name no)
@@ -15583,6 +15605,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 86.36 99.695 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 86.36 99.695 0)
 			(hide yes)
 			(show_name no)
@@ -15675,7 +15708,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C54119025"
 			(at 50.165 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -15720,6 +15753,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 50.165 153.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 50.165 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -15865,6 +15909,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 46.99 95.885 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e4c558e3-9b00-437d-8163-d46fbad54706")
 		)
@@ -15912,7 +15967,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 212.09 54.483 90)
 			(hide yes)
 			(show_name no)
@@ -15945,7 +16000,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2961367"
+		(property "LCSC Part #" ""
 			(at 212.09 52.705 90)
 			(hide yes)
 			(show_name no)
@@ -15956,7 +16011,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C2961367"
 			(at 212.09 52.705 90)
 			(hide yes)
 			(show_name no)
@@ -16001,6 +16056,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 212.09 52.705 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 212.09 52.705 90)
 			(hide yes)
 			(show_name no)
@@ -16118,6 +16184,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 216.535 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "7f4ce312-6370-4d64-aa08-cd2f01c31f9c")
 		)
@@ -16201,7 +16278,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C107365"
 			(at 127 130.175 90)
 			(hide yes)
 			(show_name no)
@@ -16246,6 +16323,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 127 130.175 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 127 130.175 90)
 			(hide yes)
 			(show_name no)
@@ -16416,6 +16504,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 201.295 259.715 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cf15b722-bd96-435f-aedf-a2bd549bbe96")
 		)
@@ -16551,6 +16650,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 74.295 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0411773f-570d-42de-86ec-f4675398d7d8")
 		)
@@ -16598,7 +16708,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 212.09 63.373 90)
 			(hide yes)
 			(show_name no)
@@ -16631,7 +16741,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2961367"
+		(property "LCSC Part #" ""
 			(at 212.09 61.595 90)
 			(hide yes)
 			(show_name no)
@@ -16642,7 +16752,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C2961367"
 			(at 212.09 61.595 90)
 			(hide yes)
 			(show_name no)
@@ -16687,6 +16797,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 212.09 61.595 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 212.09 61.595 90)
 			(hide yes)
 			(show_name no)
@@ -16744,7 +16865,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 154.94 28.2702 0)
 			(hide yes)
 			(show_name no)
@@ -16778,6 +16899,17 @@
 			)
 		)
 		(property "LSLC Part #" "C107053"
+			(at 158.75 27.305 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 158.75 27.305 90)
 			(hide yes)
 			(show_name no)
@@ -16950,7 +17082,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C3035748"
+		(property "LCSC Part #" ""
 			(at 181.61 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -16961,7 +17093,18 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C3035748"
+			(at 181.61 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 181.61 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -17078,7 +17221,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C107365"
 			(at 60.325 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -17123,6 +17266,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 60.325 153.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 60.325 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -17291,6 +17445,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 172.085 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "A1"
 			(uuid "48920c54-0104-486a-880e-3d3223af7c9a")
 		)
@@ -17412,6 +17577,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 83.185 164.465 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "811ea6f2-cea0-4b9f-b43a-6d98f8676628")
 		)
@@ -17461,7 +17637,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 39.0398 149.225 0)
 			(hide yes)
 			(show_name no)
@@ -17494,7 +17670,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C52711257"
 			(at 40.005 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -17539,6 +17715,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 40.005 153.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 40.005 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -17674,6 +17861,17 @@
 			)
 		)
 		(property "Sim.Name" ""
+			(at 92.71 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 92.71 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -17822,6 +18020,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 142.24 159.385 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7a20876a-4ffb-4747-824d-53dd27cf07e0")
 		)
@@ -17866,7 +18075,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 124.46 25.7302 0)
 			(hide yes)
 			(show_name no)
@@ -17900,6 +18109,17 @@
 			)
 		)
 		(property "LSLC Part #" "C107053"
+			(at 128.27 24.765 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 128.27 24.765 90)
 			(hide yes)
 			(show_name no)
@@ -18068,7 +18288,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C54119025"
 			(at 105.41 131.445 90)
 			(hide yes)
 			(show_name no)
@@ -18113,6 +18333,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 105.41 131.445 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 105.41 131.445 90)
 			(hide yes)
 			(show_name no)
@@ -18205,7 +18436,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" ""
 			(at 218.44 40.005 0)
 			(hide yes)
 			(show_name no)
@@ -18216,7 +18447,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C36911391"
 			(at 218.44 40.005 0)
 			(hide yes)
 			(show_name no)
@@ -18261,6 +18492,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 218.44 40.005 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 218.44 40.005 0)
 			(hide yes)
 			(show_name no)
@@ -18353,6 +18595,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 194.31 215.265 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b6e71a09-c81c-4613-bca9-1b665f86ba80")
 		)
@@ -18400,7 +18653,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DRB0008C"
+		(property "Footprint" "Package_SON:VSON-8-1EP_3x3mm_P0.65mm_EP1.65x2.4mm_ThermalVias"
 			(at 113.284 58.801 0)
 			(hide yes)
 			(show_name no)
@@ -18435,7 +18688,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C523768"
 			(at 124.46 78.105 0)
 			(hide yes)
 			(show_name no)
@@ -18480,6 +18733,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 124.46 78.105 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 124.46 78.105 0)
 			(hide yes)
 			(show_name no)
@@ -18572,6 +18836,17 @@
 			)
 		)
 		(property "Description" "muRata LQW15AN47NJ00D"
+			(at 67.31 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 67.31 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -18710,6 +18985,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 109.855 210.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 109.855 210.185 0)
 			(hide yes)
 			(show_name no)
@@ -18999,6 +19285,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 70.485 227.965 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "72e03d14-a5af-4363-8802-98c950ce2397")
 		)
@@ -19214,6 +19511,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 195.58 108.585 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ee69a7e5-d450-4051-bda0-ed829901ed57")
 		)
@@ -19341,6 +19649,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 174.625 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 174.625 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -19619,6 +19938,28 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 172.72 178.435 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSLC Part #" "C36911391"
+			(at 172.72 178.435 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "388c9cb7-3534-4a09-9386-b05f9cf74948")
 		)
@@ -19668,7 +20009,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 193.3702 137.795 0)
 			(hide yes)
 			(show_name no)
@@ -19701,7 +20042,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C52711257"
 			(at 192.405 133.985 0)
 			(hide yes)
 			(show_name no)
@@ -19746,6 +20087,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 192.405 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 192.405 133.985 0)
 			(hide yes)
 			(show_name no)
@@ -19828,6 +20180,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, X7R"
+			(at 31.75 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 31.75 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -19942,6 +20305,17 @@
 		)
 		(property "LCSC Part" "C5350082"
 			(at 175.895 1.905 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 175.895 23.495 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20129,6 +20503,28 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 191.135 259.715 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSLC Part #" "C36911391"
+			(at 191.135 259.715 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a4a77ae0-869b-402a-8341-f0e72097f95c")
 		)
@@ -20288,6 +20684,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 111.125 24.765 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2490650a-c10d-4e9a-b977-3dfd744f5a0f")
 		)
@@ -20415,6 +20822,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 142.875 127.635 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 142.875 127.635 90)
 			(hide yes)
 			(show_name no)
@@ -20640,6 +21058,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 56.515 191.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0c236d83-7cb3-4d70-8b82-4c5c4df587f8")
 		)
@@ -20801,6 +21230,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 212.725 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5455a12d-35fd-4b2c-99fa-b376f397fef1")
 		)
@@ -20873,6 +21313,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 69.85 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 69.85 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -21017,6 +21468,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 53.975 179.705 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "fa383d7f-dbd5-4612-aa9c-5b5449281dc7")
 		)
@@ -21102,7 +21564,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C54119025"
 			(at 166.37 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -21147,6 +21609,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 166.37 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 166.37 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -21229,6 +21702,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 137.795 235.585 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 137.795 235.585 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21452,6 +21936,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 128.27 159.385 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "16340aaf-9baf-4d19-9c59-755b9a025be9")
 		)
@@ -21529,6 +22024,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 206.375 208.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9059d152-9fdb-4bfc-91c0-91c234bdc52e")
 		)
@@ -21579,7 +22085,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "a"
+		(property "Footprint" ""
 			(at 44.1198 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -21602,6 +22108,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, C0G/NP0"
+			(at 45.085 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 45.085 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -21659,7 +22176,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 212.09 45.593 90)
 			(hide yes)
 			(show_name no)
@@ -21692,7 +22209,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2961367"
+		(property "LCSC Part #" ""
 			(at 212.09 43.815 90)
 			(hide yes)
 			(show_name no)
@@ -21703,7 +22220,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C2961367"
 			(at 212.09 43.815 90)
 			(hide yes)
 			(show_name no)
@@ -21748,6 +22265,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 212.09 43.815 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 212.09 43.815 90)
 			(hide yes)
 			(show_name no)
@@ -21839,7 +22367,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C114586"
+		(property "LCSC Part #" ""
 			(at 95.25 270.51 0)
 			(hide yes)
 			(show_name no)
@@ -21850,7 +22378,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C114586"
 			(at 95.25 270.51 0)
 			(hide yes)
 			(show_name no)
@@ -21895,6 +22423,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 95.25 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 95.25 270.51 0)
 			(hide yes)
 			(show_name no)
@@ -22116,7 +22655,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 154.94 21.2598 0)
 			(hide yes)
 			(show_name no)
@@ -22150,6 +22689,17 @@
 			)
 		)
 		(property "LSLC Part #" "C107053"
+			(at 158.75 22.225 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 158.75 22.225 90)
 			(hide yes)
 			(show_name no)
@@ -22376,6 +22926,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 137.795 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9d3ed4e5-339f-43a8-9f20-88cf1cebca3d")
 		)
@@ -22450,6 +23011,17 @@
 			)
 		)
 		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+			(at 196.85 243.205 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 196.85 243.205 0)
 			(hide yes)
 			(show_name no)
@@ -22631,7 +23203,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C107365"
 			(at 71.12 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -22676,6 +23248,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 71.12 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 71.12 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -22823,6 +23406,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 177.165 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5b545241-db06-4ad5-96ac-3d0f02e3fed6")
 		)
@@ -22870,7 +23464,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 212.09 72.263 90)
 			(hide yes)
 			(show_name no)
@@ -22903,7 +23497,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2961367"
+		(property "LCSC Part #" ""
 			(at 212.09 70.485 90)
 			(hide yes)
 			(show_name no)
@@ -22914,7 +23508,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C2961367"
 			(at 212.09 70.485 90)
 			(hide yes)
 			(show_name no)
@@ -22959,6 +23553,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 212.09 70.485 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 212.09 70.485 90)
 			(hide yes)
 			(show_name no)
@@ -23052,6 +23657,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 219.075 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3a53c83e-b7df-4f65-bd48-f759712bea26")
 		)
@@ -23133,6 +23749,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 206.375 210.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "eee629c7-3bea-4d96-aa44-4668e695c98c")
 		)
@@ -23154,7 +23781,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files no)
 		(dnp yes)
@@ -23205,6 +23832,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 117.475 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 117.475 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -23429,6 +24067,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 125.095 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2637e9e7-d585-4782-9416-aeee54466b2b")
 		)
@@ -23567,6 +24216,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 62.865 188.595 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cb621906-4e5d-4fb0-942a-2d50672395b6")
 		)
@@ -23646,7 +24306,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C107365"
 			(at 127 112.395 90)
 			(hide yes)
 			(show_name no)
@@ -23691,6 +24351,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 127 112.395 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 127 112.395 90)
 			(hide yes)
 			(show_name no)
@@ -23783,7 +24454,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C107365"
 			(at 95.25 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -23828,6 +24499,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 95.25 153.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 95.25 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -23963,6 +24645,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 46.99 93.345 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 46.99 93.345 90)
 			(hide yes)
 			(show_name no)
@@ -24131,7 +24824,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C916420"
 			(at 116.84 100.965 0)
 			(hide yes)
 			(show_name no)
@@ -24176,6 +24869,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 116.84 100.965 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 116.84 100.965 0)
 			(hide yes)
 			(show_name no)
@@ -24271,7 +24975,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C54119025"
 			(at 161.29 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -24326,6 +25030,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 161.29 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1f5767d8-31c3-4554-8fd5-d2a4c8a224e1")
 		)
@@ -24347,7 +25062,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files no)
 		(dnp yes)
@@ -24398,6 +25113,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 105.41 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 105.41 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -24545,6 +25271,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 145.415 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "08cd2590-5531-41ac-8e92-0099aef47922")
 		)
@@ -24616,6 +25353,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 137.795 233.045 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 137.795 233.045 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24760,6 +25508,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 142.24 151.765 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "64b55b49-0d75-40f6-b1e2-720cad72e55a")
 		)
@@ -24884,6 +25643,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 111.125 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 111.125 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -25031,6 +25801,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 212.09 108.585 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "19d35ba1-985b-4f78-89d2-7dcc37cdf9d3")
 		)
@@ -25168,6 +25949,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 66.04 85.725 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "16"
 			(uuid "28574016-7b6b-4931-8645-c33829fc2dcc")
 		)
@@ -25262,7 +26054,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DRB0008C"
+		(property "Footprint" "Package_SON:VSON-8-1EP_3x3mm_P0.65mm_EP1.65x2.4mm_ThermalVias"
 			(at 133.604 110.109 0)
 			(hide yes)
 			(show_name no)
@@ -25297,7 +26089,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C523768"
 			(at 114.3 121.285 90)
 			(hide yes)
 			(show_name no)
@@ -25352,6 +26144,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 114.3 121.285 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "a8732166-3266-4059-9b56-38086d0415ea")
 		)
@@ -25388,7 +26191,7 @@
 		(dnp no)
 		(uuid "c39e1744-0f37-4cd8-9603-7827a5e69221")
 		(property "Reference" "BT1"
-			(at 94.615 84.455 0)
+			(at 94.615 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25408,7 +26211,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_EH_S3B-EH_1x03_P2.50mm_Horizontal"
 			(at 101.6 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -25431,6 +26234,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 101.6 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 101.6 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -25605,7 +26419,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C36911391"
 			(at 155.575 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -25650,6 +26464,28 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 155.575 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 155.575 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
 			(at 155.575 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -25742,6 +26578,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 209.55 259.715 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "22b4dad6-a58f-42dd-b28d-89a2fc3ba337")
 		)
@@ -25824,7 +26671,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C36911391"
 			(at 187.96 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -25869,6 +26716,28 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 187.96 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 187.96 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
 			(at 187.96 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -25961,7 +26830,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C54119025"
 			(at 134.62 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -26006,6 +26875,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 134.62 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 134.62 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -26178,6 +27058,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 92.075 24.765 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d79f1937-8419-4751-9ac5-84fde731736d")
 		)
@@ -26225,7 +27116,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 92.71 95.758 90)
 			(hide yes)
 			(show_name no)
@@ -26249,6 +27140,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 92.71 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 92.71 93.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26340,7 +27242,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C585350"
+		(property "LCSC Part #" ""
 			(at 241.3 76.835 90)
 			(hide yes)
 			(show_name no)
@@ -26351,7 +27253,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C585350"
 			(at 241.3 76.835 90)
 			(hide yes)
 			(show_name no)
@@ -26396,6 +27298,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 241.3 76.835 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 241.3 76.835 90)
 			(hide yes)
 			(show_name no)
@@ -26562,6 +27475,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 128.27 151.765 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b11c0396-6154-43ee-9f25-bfcd23781170")
 		)
@@ -26631,6 +27555,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 210.185 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 210.185 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -26768,6 +27703,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 154.305 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 154.305 133.985 0)
 			(hide yes)
 			(show_name no)
@@ -26939,7 +27885,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C36911391"
 			(at 203.835 133.985 0)
 			(hide yes)
 			(show_name no)
@@ -26984,6 +27930,28 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 203.835 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 203.835 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
 			(at 203.835 133.985 0)
 			(hide yes)
 			(show_name no)
@@ -27155,7 +28123,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C107365"
 			(at 172.085 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -27200,6 +28168,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 172.085 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 172.085 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -27280,6 +28259,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 143.51 27.305 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 143.51 27.305 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSLC Part #" "C52711257"
 			(at 143.51 27.305 0)
 			(hide yes)
 			(show_name no)
@@ -27373,6 +28374,28 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 172.72 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 172.72 166.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSLC Part #" "C36911391"
+			(at 172.72 166.37 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27598,6 +28621,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 73.025 227.965 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5867ccdd-a9e4-46c8-8c88-06ab46738357")
 		)
@@ -27647,7 +28681,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DRB0008C"
+		(property "Footprint" "Package_SON:VSON-8-1EP_3x3mm_P0.65mm_EP1.65x2.4mm_ThermalVias"
 			(at 139.954 83.439 0)
 			(hide yes)
 			(show_name no)
@@ -27682,7 +28716,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C523768"
 			(at 151.13 64.135 0)
 			(hide yes)
 			(show_name no)
@@ -27727,6 +28761,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 151.13 64.135 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 151.13 64.135 0)
 			(hide yes)
 			(show_name no)
@@ -27908,7 +28953,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C36911391"
 			(at 83.185 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -27953,6 +28998,28 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 83.185 153.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 83.185 153.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
 			(at 83.185 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -28176,6 +29243,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 71.12 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "979bafc2-1271-413e-a93d-17a476aafd45")
 		)
@@ -28267,7 +29345,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C36911391"
 			(at 71.755 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -28312,6 +29390,28 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 71.755 153.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 71.755 153.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
 			(at 71.755 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -28459,6 +29559,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 203.835 108.585 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c6140c24-65d8-42a5-bf91-11dbd612fedd")
 		)
@@ -28584,6 +29695,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 74.93 178.435 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 74.93 178.435 90)
 			(hide yes)
 			(show_name no)
@@ -28807,6 +29929,17 @@
 				)
 			)
 		)
+		(property "Sim.Type" ""
+			(at 45.72 75.565 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b09ab6ca-1851-4014-abd5-b9ff45c0d5a3")
 		)
@@ -28824,7 +29957,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 75.565 65.405 0)
+		(at 76.2 65.405 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28835,7 +29968,7 @@
 		(fields_autoplaced yes)
 		(uuid "fc54d0d1-c34d-47aa-a34b-3c625ea907bc")
 		(property "Reference" "#PWR017"
-			(at 75.565 71.755 0)
+			(at 76.2 71.755 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28846,7 +29979,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 77.47 66.6749 0)
+			(at 78.105 66.6749 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28857,7 +29990,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 75.565 65.405 0)
+			(at 76.2 65.405 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28868,7 +30001,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 75.565 65.405 0)
+			(at 76.2 65.405 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28879,7 +30012,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 75.565 65.405 0)
+			(at 76.2 65.405 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28933,7 +30066,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 212.09 81.153 90)
 			(hide yes)
 			(show_name no)
@@ -28966,7 +30099,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2961367"
+		(property "LCSC Part #" ""
 			(at 212.09 79.375 90)
 			(hide yes)
 			(show_name no)
@@ -28977,7 +30110,7 @@
 				)
 			)
 		)
-		(property "LSLC Part #" ""
+		(property "LSLC Part #" "C2961367"
 			(at 212.09 79.375 90)
 			(hide yes)
 			(show_name no)
@@ -29022,6 +30155,17 @@
 			)
 		)
 		(property "KLC_S5.1" ""
+			(at 212.09 79.375 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 212.09 79.375 90)
 			(hide yes)
 			(show_name no)
