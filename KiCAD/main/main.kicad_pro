@@ -586,6 +586,10 @@
       {
         "netclass": "USB_90R_DIFF",
         "pattern": "USB*"
+      },
+      {
+        "netclass": "PWR_BUS",
+        "pattern": "VDDTXCO"
       }
     ]
   },
@@ -709,7 +713,7 @@
           "group_by": false,
           "label": "LSLC Part #",
           "name": "LSLC Part #",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -739,7 +743,7 @@
           "group_by": false,
           "label": "LCSC Part",
           "name": "LCSC Part",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -759,7 +763,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": false,
-      "sort_field": "LSLC Part #"
+      "sort_field": "Reference"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
