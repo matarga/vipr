@@ -1,4 +1,0 @@
-(sym_lib_table
-	(version 7)
-	(lib (name "vipr_custom") (type "KiCad") (uri "/Users/matias/Projects/VIPER_1/vipr_custom.kicad_sym") (options "") (descr ""))
-)

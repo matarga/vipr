@@ -1,9 +1,0 @@
-Manufacturer=Amphenol
-PartNumber=901-10040-1
-PartCategory=Connector
-PackageCategory=Other
-PinCount=3
-Version=1.2
-Released=2020-01-29 17:54:27
-Downloaded=2026-07-04 02:24:28
-3D=Y
